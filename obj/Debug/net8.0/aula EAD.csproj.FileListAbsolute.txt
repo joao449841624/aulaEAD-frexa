@@ -1,0 +1,14 @@
+C:\Users\TEMP.IST.004\Desktop\aula EAD\bin\Debug\net8.0\aula EAD.exe
+C:\Users\TEMP.IST.004\Desktop\aula EAD\bin\Debug\net8.0\aula EAD.deps.json
+C:\Users\TEMP.IST.004\Desktop\aula EAD\bin\Debug\net8.0\aula EAD.runtimeconfig.json
+C:\Users\TEMP.IST.004\Desktop\aula EAD\bin\Debug\net8.0\aula EAD.dll
+C:\Users\TEMP.IST.004\Desktop\aula EAD\bin\Debug\net8.0\aula EAD.pdb
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.AssemblyInfoInputs.cache
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.AssemblyInfo.cs
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.dll
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\refint\aula EAD.dll
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.pdb
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\aula EAD.genruntimeconfig.cache
+C:\Users\TEMP.IST.004\Desktop\aula EAD\obj\Debug\net8.0\ref\aula EAD.dll
